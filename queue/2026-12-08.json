@@ -21,7 +21,7 @@
     "via": "composio FACEBOOK_CREATE_VIDEO_POST"
   },
   "youtube": {
-    "status": "pending",
+    "status": "scheduled",
     "title": "50 仙的股票比 5 塊的便宜嗎？看股價之前，先看市值",
     "description": "50 仙的股票和 5 塊的股票，哪一個比較便宜？光看這兩個數字，答不出來。\n\n股價只是一股的價錢。一家公司要切成多少股是它自己決定的，切得多，每股就便宜。要知道貴不貴，得看市值（Market Cap），也就是股價乘以總股數，等於買下整家公司要付的錢。\n\n影片沒講的一點：市值算出來之後，可以倒過來問。估值學者達摩德仁（Aswath Damodaran）的做法是先不爭論「這家公司值不值這個價」，改問「它每年要賺多少錢，這個市值才說得過去」。算出那個數字，再看公司現在賺的離它有多遠，貴不貴就不必靠感覺。\n\n老蕭用這個方法拆過幾家市值上兆美元的公司，寫在這篇：\nhttps://finoldstager.short.gy/market-cap-yt\n\n你買股票的時候，會先看股價還是先看市值？\n\n#股票投資 #市值 #價值投資",
     "tags": [
@@ -33,6 +33,9 @@
       "價值投資",
       "估值",
       "理財老司機"
-    ]
+    ],
+    "video_id": "6ldWoioSKVg",
+    "url": "https://youtube.com/shorts/6ldWoioSKVg",
+    "published_at": "2026-12-08T12:30:00Z"
   }
 }
