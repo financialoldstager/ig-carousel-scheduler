@@ -28,5 +28,11 @@
       "美股下跌",
       "理財老司機"
     ]
+  },
+  "fb": {
+    "status": "scheduled",
+    "video_id": "1559191736048249",
+    "scheduled_publish_time": "2026-12-12T20:30:00+08:00",
+    "via": "composio FACEBOOK_CREATE_VIDEO_POST"
   }
 }
