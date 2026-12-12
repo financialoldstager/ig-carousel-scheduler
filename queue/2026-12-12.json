@@ -15,7 +15,7 @@
     "status": "pending"
   },
   "youtube": {
-    "status": "pending",
+    "status": "scheduled",
     "title": "風險評估表說你扛得住，股市跌 10% 你睡得著嗎？",
     "description": "風險評估表說你能承受中度風險。市場真的跌 10% 的那個晚上，你睡得著嗎？\n\n影片沒講的一點：老蕭在 2024 年那次小股災寫過，股災就像市場老師在批改作業，改的是你有沒有做好資產配置。事先定好股票、債券和現金各佔多少的人，市場跌了不必臨時想辦法，照原本的比例再平衡就好。前提是這個比例定在自己睡得著的水位，大跌那天才照得下去。\n\n市場老師在股災裡教的三件事，老蕭寫在這篇：\nhttps://finoldstager.short.gy/risk-tolerance-yt\n\n今年 11 月那一波下跌，你晚上睡得好嗎？\n\n#風險承受度 #資產配置 #投資心理",
     "tags": [
@@ -27,7 +27,10 @@
       "投資心理",
       "美股下跌",
       "理財老司機"
-    ]
+    ],
+    "video_id": "DGKgq9EYVkE",
+    "url": "https://youtube.com/shorts/DGKgq9EYVkE",
+    "published_at": "2026-12-12T12:30:00Z"
   },
   "fb": {
     "status": "scheduled",
